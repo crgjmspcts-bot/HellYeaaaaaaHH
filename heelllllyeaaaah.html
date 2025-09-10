@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Webpage</title>
+    <style>
+        body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    /* Aura background */
+    background: radial-gradient(circle at center, #ff4b2b, #ff416c, #2a5298, #1e3c72);
+    background-size: 400% 400%;
+    animation: auraFlow 10s ease-in-out infinite;
+}
+
+/* Glowing aura pulse around everything */
+body::before {
+    content: "";
+    position: fixed;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1), transparent 70%);
+    animation: auraPulse 6s ease-in-out infinite;
+    z-index: -1;
+}
+
+@keyframes auraFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes auraPulse {
+    0%, 100% { transform: scale(1); opacity: 0.4; }
+    50% { transform: scale(1.2); opacity: 0.8; }
+}
+
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to My First HTML Page</h1>
+
+    <h2>Introduction</h2>
+    <p>This is a simple webpage created using HTML 
+       It shows how headings, paragraphs, and images look when styled awesomely and.</p>
+
+   
+   <img src="RaptorFlight.webp" alt="Fighter Jets">
+    <p class="caption">"Steel predators slicing through the heavens with unstoppable force. The best the world has to offer (F22 Raptors)"</p>
+
+   <img src="R1250GS.webp" alt="Adventure Motorcycle">
+    <p class="caption">"A beast on two wheels — built for the untamed, roaring across deserts and mountains alike.Premium and Rugged (BMW GS1250)"</p>
+
+  <img src="spinosaurus.webp" alt="Spinosaurus">
+    <p class="caption">"From the depths of prehistory, the Spinosaurus rises — teeth sharp, tail thrashing, pure chaos incarnate.(The best there is in the game)"</p>
+
+           <h2 style="text-align:center;">The Final Word</h2>
+    <p style="text-align:center; max-width:800px; margin:0 auto; line-height:1.8;">
+        What you’ve seen here is not just a collection of code, images, or style.  
+        This is proof that with nothing but simple lines of HTML and CSS,  
+        you can forge entire worlds, ignite imagination, and unleash power  
+        that rivals thunder in the sky and monsters from the past.  
+    </p>
+
+    <p style="text-align:center; font-size:1.4rem; font-weight:bold; margin-top:2rem; color:#ffdf5d; text-shadow:0 0 10px #ffae00, 0 0 20px #ffae00;">
+        ⚡ Awesomeness is not given — it is coded. ⚡
+    </p>
+
+</body>
+</html>
